@@ -5,3 +5,5 @@ Welcome to the HeRAMS-UserManual wiki!
 </video>
 
 ![](https://github.com/luna404/HeRAMS-UserManual/blob/master/media/videos/Login.mp4)
+
+![](https://github.com/luna404/HeRAMS-UserManual/blob/master/media/videos/user_login.gif)
