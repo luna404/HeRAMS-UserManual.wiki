@@ -1,5 +1,3 @@
-# HeRAMS User Manual <img src="https://github.com/luna404/HeRAMS-UserManual/blob/master/media/images/HeRAMS.png" height="45" align="right"></img>
-
 ## Overview
 This user manual aims to help user navigate the [HeRAMS](https://herams.org/login) platform.
 
@@ -47,10 +45,11 @@ This user manual aims to help user navigate the [HeRAMS](https://herams.org/logi
 ### Login
 Follow the steps below to access the HeRAMS platform. 
 1. Open the link https://herams.org in your browser. 
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 	<img src="https://github.com/luna404/HeRAMS-UserManual/blob/master/media/images/icon_tip.png" height="30" align="top" alt='tip'></img>
-	<i> Tip: It is recommended to user either FireFox or Chrome. </i>
-</p>
+	<i> Tip: It is recommended to user either FireFox or Chrome. </i></span>
+
 2. A pop-up window will appear prompting you to enter your username (email) and password. For new users, please follow the instruction [here](#create-user-account) to create your account. 
 3. Enter you username (email) and password in the designated fields and click the <img src="https://github.com/luna404/HeRAMS-UserManual/blob/master/media/images/bt_login.png" height="20" align="top"></img> button. 
 <p align="center">
