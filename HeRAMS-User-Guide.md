@@ -2,14 +2,14 @@
 ## Introductions
 
 Welcome to the **HeRAMS User Guide**. 
-This user guide was designed for users of the [HeRAMS platform](https://herams.org/login) and aims to provide users with a brief overview of key components of the platform. 
-In addition, step-by-step instruction for common tasks intend to faciliate navigating the platfrom 
-It should be noted that the guide solely address issues realted to the HERAMS paltfrom. For gerneral information on the HeRAMS approach and for techinical guidance please consult the [WHO HeRAMS webpage](https://www.who.int/hac/herams/en/). 
+This user guide was designed for users of the [HeRAMS platform](https://herams.org/user/login) and aims to provide users with a brief overview of key components of the platform. 
+In addition, step-by-step instruction for common tasks intend to facilitate navigating the platform 
+It should be noted that the guide solely address issues related to the HERAMS paltfrom. For gerneral information on the HeRAMS approach and for technical guidance please consult the [WHO HeRAMS webpage](https://www.who.int/hac/herams/en/). 
 
 The first two chapters of this user guide are intended for all users and provide step-by-step instructions on how to [access the HeRAMS platform](#1-login--user-profile) as well as a brief overview on the [Project dashboards](#2-explore-data). 
 [Chapter 3](#3-edit-data) is intended for data editor and covers covers essential steps on how to access, edit and download data. 
-[Chapter 4](#4-herams-administration) offers addtional guidance for country administrators and provides detailed information related to user management, access permissions, 
-and the configuration of the project specific interactive dashbaords. For additional questions, please contact the [HeRAMS Support Team](mailto:herams@who.int)
+[Chapter 4](#4-herams-administration) offers additional guidance for country administrators and provides detailed information related to user management, access permissions, 
+and the configuration of the project specific interactive dashboards. For additional questions, please contact the [HeRAMS Support Team](mailto:herams@who.int)
 
 ## Table of Content
 
@@ -94,7 +94,7 @@ and the configuration of the project specific interactive dashbaords. For additi
 <b><a href="#faq">5. FAQ</a></b>
 
 ##	 1. Login, Registration & User Profile
-This chapter provides step-by-step instructions on how to access the HeRAMS platform, create a user acount and update your user profile. 
+This chapter provides step-by-step instructions on how to access the HeRAMS platform, create a user account and update your user profile. 
 
 ### Login & Registration
 
@@ -138,11 +138,11 @@ In case you forgot your password, the instruction below will guide through the s
 4. Below the email field, you should see a Captcha image similar to the one displayed here <img src="https://github.com/luna404/HeRAMS-UserManual/blob/master/media/img/img_captcha.png" height="20" align="top" alt="Submit"></img>.
 Enter the the characters displayed into the field below. 
 5. Click the <img src="https://github.com/luna404/HeRAMS-UserManual/blob/master/media/img/bt_submit_en.png" height="20" align="top" alt="Submit"></img> button.
-6. An automated email will with a link to reset your pasword will be sent to your email address. 
+6. An automated email will with a link to reset your password will be sent to your email address. 
 
 <p align="center">
 	<img src="https://github.com/luna404/HeRAMS-UserManual/blob/master/media/img/icon_tip.png" height="30" align="top" alt='tip'></img>
-	<i> If you did not receive this email, please check your spam or bluck email folder. </i>
+	<i> If you did not receive this email, please check your spam or bulck email folder. </i>
 </p>
 
 7. Open the link and enter your new password.
@@ -161,7 +161,7 @@ without requiring additional support.
 
 #### Register (Create a User Account)
 
-1. To register as a new user, open the link [https://herams.org](https://herams.org) in your browser.
+1. To register as a new user, open the link [https://herams.org](https://herams.org/user/login) in your browser.
 2. On the sign-in page, click the [sign-up](https://herams.org/user/register) link located just above the <img src="https://github.com/luna404/HeRAMS-UserManual/blob/master/media/img/bt_login.png" height="20" align="top" ></img> button.
 3. On the page that opens, enter your name, email and password. 
 
@@ -286,7 +286,7 @@ For example, the image below displays a sub-page of the Nigeria dashboard. To re
 
 This section provides a few tips and tricks on how to customize the dashboard.
 
- - ***Mouseover messages***: If you hover with your mouse over a point on the map or the chart, you will see a small pop-up message appearing displaying further details.
+ - ***Mouse-over messages***: If you hover with your mouse over a point on the map or the chart, you will see a small pop-up message appearing displaying further details.
  - ***Adjust the map zoom level and focus area***: You can adjust the zoom level of the maps using the scroll button on your mouse. In addition, you can change the focus area of the map. 
  Make sure your mouse is in the map element. Right click *(hold)* and drag the map in the desired direction. This will move the map focus area.
  - ***Remove items for charts or maps***: By clicking the icons in the legend, you can remove a category from a chart or map.  To add it again, simply click the circle again.
@@ -560,7 +560,7 @@ If HeRAMS is used as a monitoring tool, you can update health facility while kee
 ### Download data
 
 It is possible to download part of the data as **CSV** for further analysis in-depth analysis. In rare cases, permission have been granted to download
- the entire data set. To donwload the entire data set please follow the instructions [here](#download-the-entire-data-set), otherwise see the section below. 
+ the entire data set. To download the entire data set please follow the instructions [here](#download-the-entire-data-set), otherwise see the section below. 
 
 ### Download Workspace Data
 
@@ -646,7 +646,7 @@ There are two permission levels for workspaces.
 1. Manage the underlying response data.
 2. Full access, includes editing the workspace properties, token and response data.
 
-Users with the role of **Data Editor** have access to update the response data (option 1) while **Workspace Owners** might be given elevated permission (option 2) allowing them to add additional users to their workspace.1. Manage the underlying response data
+Users with the role of **Data Editor** have access to update the response data (option 1) while **Workspace Owners** might be given elevated permission (option 2) allowing them to add additional users to their workspace and to manage the underlying response data
 
 #### Add a User to a Workspace
 
@@ -832,8 +832,8 @@ Users with the permissions to edit dashboards can modify charts and maps directl
 This section covers the steps required to add a new element to an existing dashboard page. 
 If you would like to extend your dashboard by adding additional pages, please see the section [below](#add-a-new-page) on how to add a page to a dashboard.
 
-1. Follow the instructions outlined [here](#modify-a-project) to open the **Poject Settings page. 
-2. In the buttom half of the page you should see a list of all available dashboard pages. For each page, the table displays the title, parent sort id.
+1. Follow the instructions outlined [here](#modify-a-project) to open the Project Settings page. 
+2. In the bottom half of the page you should see a list of all available dashboard pages. For each page, the table displays the title, parent sort id.
 
 <p align="center">
 	<img src="https://github.com/luna404/HeRAMS-UserManual/blob/master/media/img/HeRAMS_dashboard_pages_table.png" alt="dashboard pages table" height="300"></img>
@@ -841,7 +841,7 @@ If you would like to extend your dashboard by adding additional pages, please se
 
 3. Open the page you would like to modify using the <img src="https://github.com/luna404/HeRAMS-UserManual/blob/master/media/img/icon_pencil_black.png" height="20" align="top" alt='pencil '></img> icon next to the page's name.
 4. In the bottom half of the page, you should see three buttons <img src="https://github.com/luna404/HeRAMS-UserManual/blob/master/media/img/bt_create_element_white.png" height="20" align="top" alt='create element'></img> button 
-5. Select which type of element you would like to add by clicking the corresonding button.
+5. Select which type of element you would like to add by clicking the corresponding button.
 6. You should now see a page similar to the one displayed below. 
 
 
@@ -863,7 +863,7 @@ If you would like to extend your dashboard by adding additional pages, please se
 	<i> For charts with large legend elements, it is recommended to use a **Width** of 2 to assure the legend is displayed correctly.</i>
 </p>
 
-11. Optionally, the **Title** field allows you to overwirte the default title. 
+11. Optionally, the **Title** field allows you to overwrite the default title. 
 12. For **Maps & Charts**, The bottom half of the page, displays the list of pre-defined answer options of the selected question. Click the color next to the 
 category name. This will opens a color picker allowing you pick custom colors. 
 13. For **Maps**, you can further specify the size of the dots by increasing/decreasing the  **Marker Radius**.
@@ -938,7 +938,7 @@ In case you encounter an issue that is not addressed here, please contact your c
 If you did not receive an email upon registering or resetting your password, follow the steps below to troubleshoot the issue. 
 1. Refresh your inbox. It might take a few minutes for email to appear.
 2. Check your spam/junk folder.
-3. Try to register again. You might have accidentaly misspelled your email. 
+3. Try to register again. You might have accidentally misspelled your email. 
 4. If the above steps did not solve your issues, please contact your system administrator or send and emails to [herams@who.int](mailto:herams@who.int). 
 </details>
 
@@ -975,8 +975,7 @@ If you did not receive an email upon registering or resetting your password, fol
 
 <details>
 	<summary><b>Edites/updates to a health facility don't appear on the dashboard</b></summary>
-	It is important to note that the data displayed on the interactive dashboards are only synchronized every 30 mintures. Thus, is it is possible that
-	updates to the data don't show immediately on the dashboards. To solve the issue, manually sync the data cache of the workspace. For more information on 
+	It is important to note that the data displayed on the interactive dashboards are only synchronized every 30 minutes. Thus, is it is possible that updates to the data don't show immediately on the dashboards. To solve the issue, manually sync the data cache of the workspace. For more information on 
 	data caching read the section on [Workspaces](#workspaces).
 </details>
 
